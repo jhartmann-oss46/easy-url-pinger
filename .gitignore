@@ -1,0 +1,11 @@
+# jhartmann-oss46 local ignores (3c6e41)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.coverage
